@@ -1,0 +1,73 @@
+<app-page-hero
+  title="About Thangam Consulting"
+  subtitle="ISO Certification Consultancy & Training Provider since 2021"
+  breadcrumb="About Us"
+  image="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80">
+</app-page-hero>
+
+<section style="background:#fff">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal-l">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=85" alt="Team">
+          <div class="about-img-overlay"></div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">15+</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Who We <span>Are</span></h2>
+        <span class="gold-line"></span>
+        <p style="color:var(--text-mid);line-height:1.75;margin-bottom:16px;font-size:.96rem">
+          Established in 2021, Thangam Consulting is a dedicated ISO certification consultancy and training provider headquartered in Coimbatore, Tamil Nadu. We help organizations across diverse industries implement international management standards with practical, results-driven support.
+        </p>
+        <p style="color:var(--text-mid);line-height:1.75;font-size:.96rem">
+          Our team brings hands-on industrial experience across Engineering, Automobile, Foundry, Food Processing, Manufacturing, Process Industries, and Service sectors.
+        </p>
+        <div style="margin-top:24px">
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-star"></i></div>
+            <div class="about-point-text"><strong>Mission:</strong> Empower organizations with the knowledge and systems to achieve and sustain international certifications.</div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-eye"></i></div>
+            <div class="about-point-text"><strong>Vision:</strong> To be the most trusted ISO consultancy in South India, known for practical implementation and lasting partnerships.</div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-handshake"></i></div>
+            <div class="about-point-text"><strong>Values:</strong> Integrity, expertise, client focus, and commitment to continual improvement.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg);padding:64px 0">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-tag">Why Choose Us</span>
+      <h2 class="section-title">Our <span>Strengths</span></h2>
+      <span class="gold-line" style="margin:14px auto 40px"></span>
+    </div>
+    <div class="strengths-grid">
+      <div class="vas-card reveal" *ngFor="let s of strengths">
+        <div class="vas-header">
+          <div class="vas-icon"><i [class]="s.icon"></i></div>
+          <div class="vas-title">{{ s.title }}</div>
+        </div>
+        <div class="vas-desc">{{ s.desc }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta
+  title="Ready to Begin Your ISO Journey?"
+  subtitle="Contact us for a free consultation and gap assessment."
+  btnLabel="Get In Touch">
+</app-cta>

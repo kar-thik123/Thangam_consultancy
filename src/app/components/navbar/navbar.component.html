@@ -1,0 +1,42 @@
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-map-marker-alt"></i>&nbsp; {{ data.address }}</span>
+    <div>
+      <a href="mailto:{{ data.email }}"><i class="fas fa-envelope"></i>&nbsp; {{ data.email }}</a>
+      <a href="tel:{{ data.phone }}"><i class="fas fa-phone"></i>&nbsp; {{ data.phone }}</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" [style.box-shadow]="navShadow ? '0 4px 24px rgba(15,42,68,.15)' : '0 2px 16px rgba(15,42,68,.09)'">
+  <div class="nav-inner">
+    <a class="logo" routerLink="/">
+      <img src="assets/images/logo.jpg" alt="Thangam Consulting">
+    </a>
+
+    <ul class="nav-links">
+      <li><a routerLink="/"             routerLinkActive="active-link" [routerLinkActiveOptions]="{exact:true}" (click)="closeMenu()">Home</a></li>
+      <li><a routerLink="/about"        routerLinkActive="active-link" (click)="closeMenu()">About Us</a></li>
+      <li><a routerLink="/services"     routerLinkActive="active-link" (click)="closeMenu()">Services</a></li>
+      <li><a routerLink="/value-added"  routerLinkActive="active-link" (click)="closeMenu()">Value Added</a></li>
+      <li><a routerLink="/blog"         routerLinkActive="active-link" (click)="closeMenu()">Blog</a></li>
+      <li><a routerLink="/contact"      routerLinkActive="active-link nav-cta" (click)="closeMenu()">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" (click)="toggleMob()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" [class.open]="mobOpen">
+  <a routerLink="/"            (click)="closeMenu()">Home</a>
+  <a routerLink="/about"       (click)="closeMenu()">About Us</a>
+  <a routerLink="/services"    (click)="closeMenu()">Services</a>
+  <a routerLink="/value-added" (click)="closeMenu()">Value Added Services</a>
+  <a routerLink="/blog"        (click)="closeMenu()">Blog</a>
+  <a routerLink="/contact"     (click)="closeMenu()">Contact Us</a>
+</div>

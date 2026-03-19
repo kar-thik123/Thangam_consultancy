@@ -1,0 +1,56 @@
+<app-page-hero
+  title="Value Added Services"
+  subtitle="Supporting businesses beyond ISO certification"
+  breadcrumb="Value Added Services"
+  image="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80">
+</app-page-hero>
+
+<section class="value-added" style="padding-top:60px">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:48px">
+      <span class="section-tag">Beyond Certification</span>
+      <h2 class="section-title">Comprehensive <span>Support Services</span></h2>
+      <span class="gold-line" style="margin:14px auto 0"></span>
+    </div>
+
+    <div class="vas-grid">
+      <!-- Regular VAS Cards -->
+      <div class="vas-card reveal" *ngFor="let v of data.vasCards">
+        <div class="vas-header">
+          <div class="vas-icon"><i [class]="v.icon"></i></div>
+          <div class="vas-title">{{ v.title }}</div>
+        </div>
+        <div class="vas-desc">{{ v.desc }}</div>
+        <div class="vas-tags">
+          <span class="vas-tag" *ngFor="let t of v.tags">{{ t }}</span>
+        </div>
+      </div>
+
+      <!-- Environmental Monitoring – full-width card -->
+      <div class="vas-card reveal" style="grid-column:1/-1">
+        <div class="vas-header">
+          <div class="vas-icon"><i class="fas fa-leaf"></i></div>
+          <div class="vas-title">Environmental Monitoring Services</div>
+        </div>
+        <div class="vas-desc">Comprehensive environmental monitoring and testing under NABL 17025 accreditation.</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:20px">
+          <div *ngFor="let e of data.envMonitoring"
+               style="background:var(--bg);padding:14px 16px;border-radius:8px;font-size:.85rem;color:var(--text-mid)">
+            <i [class]="e.icon" style="color:var(--gold);margin-right:8px"></i>{{ e.label }}
+          </div>
+        </div>
+        <div style="margin-top:16px">
+          <span class="nabl-badge">
+            <i class="fas fa-award"></i>&nbsp; All tests under NABL 17025 Accreditation
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta
+  title="Enquire About Our Value Added Services"
+  subtitle="Get customized solutions for your compliance and regulatory needs."
+  btnLabel="Get In Touch">
+</app-cta>

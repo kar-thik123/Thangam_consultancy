@@ -1,0 +1,119 @@
+<app-hero></app-hero>
+
+<!-- ABOUT SNIPPET -->
+<section class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal-l">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=85" alt="Thangam Consulting team">
+          <div class="about-img-overlay"></div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">15+</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Expert ISO Consultancy<br>You Can <span>Trust</span></h2>
+        <span class="gold-line reveal"></span>
+        <p class="section-desc">Established in 2021, Thangam Consulting helps organizations implement ISO standards through structured system implementation and expert guidance. Our team has strong industrial experience supporting companies in improving quality management, operational efficiency, and regulatory compliance.</p>
+        <div style="margin-top:20px">
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-check"></i></div>
+            <div class="about-point-text">Expert team with deep industrial experience across diverse manufacturing and service sectors.</div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-check"></i></div>
+            <div class="about-point-text">Comprehensive support from gap analysis to certification — documentation, training, and audit.</div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-check"></i></div>
+            <div class="about-point-text">All environmental monitoring conducted under NABL 17025 accreditation.</div>
+          </div>
+        </div>
+        <div style="margin-top:28px">
+          <a routerLink="/about" class="btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES (first 6) -->
+<section class="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="reveal">
+        <span class="section-tag">ISO Standards</span>
+        <h2 class="section-title">Certification <span>Services</span></h2>
+        <span class="gold-line"></span>
+        <p class="section-desc">Comprehensive consultancy across all major ISO management standards.</p>
+      </div>
+      <a routerLink="/services" class="btn-primary reveal">View All Services</a>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal" *ngFor="let s of heroServices">
+        <div class="service-icon"><i [class]="s.icon"></i></div>
+        <span class="service-num">{{ s.num }}</span>
+        <div class="service-std">{{ s.std }}</div>
+        <h3 class="service-title">{{ s.title }}</h3>
+        <p class="service-desc">{{ s.desc }}</p>
+        <div class="service-features">
+          <span class="feature-tag" *ngFor="let t of s.tags">{{ t }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="training">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-tag" style="background:rgba(212,160,23,.15);color:var(--gold-light)">Training Programs</span>
+      <h2 class="section-title" style="color:#fff">Build Internal <span style="color:var(--gold-light)">Competence</span></h2>
+      <span class="gold-line" style="margin:14px auto 28px"></span>
+      <p class="section-desc" style="color:rgba(255,255,255,.7);margin:0 auto">Customized programs to empower your team with knowledge to implement and sustain management systems.</p>
+    </div>
+    <div class="training-grid">
+      <div class="training-card reveal" *ngFor="let t of data.trainingCards">
+        <div class="training-icon"><i [class]="t.icon"></i></div>
+        <h3 class="training-title">{{ t.title }}</h3>
+        <p class="training-desc">{{ t.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="industries">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-tag">Industries Served</span>
+      <h2 class="section-title">Sectors We <span>Support</span></h2>
+      <span class="gold-line" style="margin:14px auto 28px"></span>
+    </div>
+    <div class="industries-grid">
+      <div class="industry-card reveal" *ngFor="let ind of data.industries">
+        <img class="industry-img" [src]="ind.img" [alt]="ind.name">
+        <div class="industry-body">
+          <div class="industry-icon"><i [class]="ind.icon"></i></div>
+          <div class="industry-name">{{ ind.name }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS MARQUEE -->
+<app-clients></app-clients>
+
+<!-- CTA -->
+<app-cta
+  title="Start Your ISO Certification Journey Today"
+  subtitle="Speak with our experts and discover how we can help your organization achieve international certification."
+  btnLabel="Get Consultation"
+  btn2Label="Contact Our Experts">
+</app-cta>

@@ -1,0 +1,87 @@
+<footer>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div>
+          <div class="footer-logo" style="margin-bottom:16px">
+            <a routerLink="/"><img src="assets/images/logo.jpg" alt="Thangam Consulting"
+              style="height:56px;width:auto;object-fit:contain;"></a>
+          </div>
+          <p class="footer-about">Established in 2021, Thangam Consulting helps organizations implement ISO standards through structured system implementation, expert guidance, and practical training programs.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/{{ data.whatsapp }}" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a routerLink="/">Home</a></li>
+            <li><a routerLink="/about">About Us</a></li>
+            <li><a routerLink="/services">Services</a></li>
+            <li><a routerLink="/value-added">Value Added Services</a></li>
+            <li><a routerLink="/blog">Blog</a></li>
+            <li><a routerLink="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- ISO Services -->
+        <div>
+          <div class="footer-col-title">ISO Services</div>
+          <ul class="footer-links">
+            <li><a routerLink="/services">ISO 9001 – Quality</a></li>
+            <li><a routerLink="/services">ISO 14001 – Environment</a></li>
+            <li><a routerLink="/services">ISO 45001 – Safety</a></li>
+            <li><a routerLink="/services">ISO 22000 – Food Safety</a></li>
+            <li><a routerLink="/services">ISO 27001 – InfoSec</a></li>
+            <li><a routerLink="/services">IATF 16949 – Automotive</a></li>
+            <li><a routerLink="/services">ISO 50001 – Energy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>THANGAM &amp; CO, 5/46E, Kaniyur,<br>Karumathampatti, Coimbatore,<br>Tamil Nadu – 641659</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:{{ data.phone }}">{{ data.phone }}</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:{{ data.email }}">{{ data.email }}</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/{{ data.whatsapp }}" target="_blank" rel="noopener">
+              {{ data.phone }} (WhatsApp)
+            </a>
+          </div>
+          <div style="margin-top:16px;padding:12px 14px;background:rgba(212,160,23,.1);border:1px solid rgba(212,160,23,.22);border-radius:8px;font-size:.8rem;color:rgba(255,255,255,.55);line-height:1.6">
+            <i class="fas fa-award" style="color:#D4A017;margin-right:6px"></i>
+            Environmental testing under <strong style="color:#F2C94C">NABL 17025</strong> accreditation
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      &copy; {{ year }} <span>Thangam Consulting</span>. All rights reserved. |
+      ISO Certification Consultancy &amp; Training | Coimbatore, Tamil Nadu
+    </div>
+  </div>
+</footer>

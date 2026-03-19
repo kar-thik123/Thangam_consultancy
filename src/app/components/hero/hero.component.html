@@ -1,0 +1,43 @@
+<div class="hero">
+  <div class="carousel-slides" id="carousel"
+       [style.transform]="'translateX(-' + (current * 33.333) + '%)'">
+
+    <div *ngFor="let slide of slides; let i = index"
+         class="slide" [class.active-slide]="i === current">
+      <div class="slide-bg"></div>
+      <div class="slide-content">
+        <span class="slide-tag" [innerHTML]="slide.tag"></span>
+        <h1 class="slide-title" [innerHTML]="slide.title"></h1>
+        <p class="slide-subtitle">{{ slide.subtitle }}</p>
+        <p class="slide-desc">{{ slide.desc }}</p>
+        <div class="slide-btns">
+          <a [routerLink]="slide.btn1.link" class="btn-primary">{{ slide.btn1.label }}</a>
+          <a [routerLink]="slide.btn2.link" class="btn-outline">{{ slide.btn2.label }}</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-arrow arrow-prev" (click)="prev()" aria-label="Previous slide">
+    <i class="fas fa-chevron-left"></i>
+  </button>
+  <button class="carousel-arrow arrow-next" (click)="next()" aria-label="Next slide">
+    <i class="fas fa-chevron-right"></i>
+  </button>
+
+  <div class="carousel-controls">
+    <button *ngFor="let slide of slides; let i = index"
+            class="dot" [class.active]="i === current"
+            (click)="goTo(i)" [attr.aria-label]="'Slide ' + (i+1)">
+    </button>
+  </div>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <div class="stat-item" *ngFor="let s of data.stats">
+      <span class="stat-num">{{ s.num }}</span>
+      <span class="stat-label">{{ s.label }}</span>
+    </div>
+  </div>
+</div>

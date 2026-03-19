@@ -1,0 +1,82 @@
+<app-page-hero
+  title="Knowledge Hub"
+  subtitle="Insights on ISO certification, quality management, and compliance"
+  breadcrumb="Blog"
+  image="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1600&q=80&fm=webp">
+</app-page-hero>
+
+<section class="blog" style="padding-top:60px;padding-bottom:60px">
+  <div class="container">
+    <div *ngIf="error" style="text-align:center; padding: 80px 0; color: #ffb347;">{{ error }}</div>
+
+    <div class="cross-fade-container">
+      <!-- Skeleton layer -->
+      <div class="content-layer" [class.content-hidden]="allBlogs.length > 0">
+        <div class="blog-grid-sync">
+          <article class="blog-card blog-skeleton" *ngFor="let i of [1,2,3]">
+            <div class="blog-img sk-img"></div>
+            <div class="blog-body">
+              <div class="sk-line" style="width:40%;height:12px;margin-bottom:16px"></div>
+              <div class="sk-line" style="width:90%;height:20px;margin-bottom:10px"></div>
+              <div class="sk-line" style="width:70%;height:14px"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Live content layer -->
+      <div class="content-layer" [class.content-hidden]="allBlogs.length === 0">
+        <div class="blog-grid-sync" *ngIf="pagedBlogs.length > 0">
+          <article class="blog-card reveal" *ngFor="let post of pagedBlogs; let i = index; trackBy: trackBySlug">
+            <div class="blog-img">
+              <a [routerLink]="['/blog', post.slug]">
+                <img [src]="post.image" [alt]="post.title"
+                     [loading]="i < 3 ? 'eager' : 'lazy'" 
+                     [attr.fetchpriority]="i < 3 ? 'high' : 'auto'"
+                     decoding="async"
+                     width="640" height="360"
+                     style="aspect-ratio:16/9;object-fit:cover;width:100%">
+              </a>
+              <span class="blog-cat">{{ post.date }}</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <i class="fas fa-calendar-alt"></i> {{ post.date }}
+                &nbsp;|&nbsp;
+                <i class="fas fa-user"></i> Thangam Consulting
+              </div>
+              <h3 class="blog-title">
+                <a [routerLink]="['/blog', post.slug]" style="color:inherit">{{ post.title }}</a>
+              </h3>
+              <p class="blog-excerpt">{{ post.intro }}</p>
+              <a [routerLink]="['/blog', post.slug]" class="blog-read">
+                Read Article <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pagination Controls -->
+    <div class="pagination" *ngIf="totalPages > 1 && allBlogs.length > 0">
+      <button class="pag-btn" [disabled]="currentPage === 1" (click)="prevPage()">
+        <i class="fas fa-arrow-left"></i> Previous
+      </button>
+      <span class="pag-info">Page {{ currentPage }} of {{ totalPages }}</span>
+      <button class="pag-btn" [disabled]="currentPage === totalPages" (click)="nextPage()">
+        Next <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <p *ngIf="allBlogs.length > 0 && !error" style="text-align:center;margin-top:48px;color:var(--text-mid);font-size:.9rem">
+       <a routerLink="/contact" style="color:var(--gold)">Contact us</a> to request topics.
+    </p>
+  </div>
+</section>
+
+<app-cta
+  title="Have a Question About ISO Certification?"
+  subtitle="Our experts are ready to help."
+  btnLabel="Contact Us">
+</app-cta>

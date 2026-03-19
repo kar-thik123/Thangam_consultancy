@@ -1,0 +1,53 @@
+<app-page-hero
+  title="ISO Certification Services"
+  subtitle="Comprehensive consultancy across all major international management standards"
+  breadcrumb="Services"
+  image="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1600&q=80">
+</app-page-hero>
+
+<!-- ALL SERVICES GRID -->
+<section class="services" style="padding-top:60px">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:48px">
+      <span class="section-tag">ISO Standards</span>
+      <h2 class="section-title">Our <span>Certification Services</span></h2>
+      <span class="gold-line" style="margin:14px auto 0"></span>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal" *ngFor="let s of data.services">
+        <div class="service-icon"><i [class]="s.icon"></i></div>
+        <span class="service-num">{{ s.num }}</span>
+        <div class="service-std">{{ s.std }}</div>
+        <h3 class="service-title">{{ s.title }}</h3>
+        <p class="service-desc">{{ s.desc }}</p>
+        <div class="service-features">
+          <span class="feature-tag" *ngFor="let t of s.tags">{{ t }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING SECTION -->
+<section class="training">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <span class="section-tag" style="background:rgba(212,160,23,.15);color:var(--gold-light)">Training Programs</span>
+      <h2 class="section-title" style="color:#fff">ISO Training <span style="color:var(--gold-light)">Programs</span></h2>
+      <span class="gold-line" style="margin:14px auto 28px"></span>
+    </div>
+    <div class="training-grid">
+      <div class="training-card reveal" *ngFor="let t of data.trainingCards">
+        <div class="training-icon"><i [class]="t.icon"></i></div>
+        <h3 class="training-title">{{ t.title }}</h3>
+        <p class="training-desc">{{ t.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta
+  title="Need a Specific ISO Standard?"
+  subtitle="Contact us to discuss your requirements and get a customized proposal."
+  btnLabel="Request a Quote">
+</app-cta>

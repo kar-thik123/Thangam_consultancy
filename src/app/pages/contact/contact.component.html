@@ -1,0 +1,138 @@
+<app-page-hero
+  title="Contact Thangam Consulting"
+  subtitle="Reach out for ISO consultancy, training enquiries, or any support"
+  breadcrumb="Contact"
+  image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80">
+</app-page-hero>
+
+<section class="contact" style="padding-top:60px">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: Info + Map -->
+      <div class="reveal-l">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Start a <span>Conversation</span></h2>
+        <span class="gold-line"></span>
+        <p style="color:var(--text-mid);font-size:.92rem;line-height:1.7;margin-bottom:32px">
+          Whether you need ISO certification guidance, training, or compliance support — our team is here to help.
+          Contact us today for a free initial consultation.
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-label">Office Address</div>
+            <div class="contact-value">
+              THANGAM &amp; CO<br>
+              5/46E, Kaniyur, Karumathampatti,<br>
+              Coimbatore, Tamil Nadu – 641659
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value"><a href="tel:{{ data.phone }}">{{ data.phone }}</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:{{ data.email }}">{{ data.email }}</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-value">
+              <a href="https://wa.me/{{ data.whatsapp }}" target="_blank" rel="noopener">{{ data.phone }}</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=11.1076,77.1526&z=17&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="reveal-r">
+        <div class="contact-form">
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--navy);margin-bottom:24px;text-transform:uppercase">
+            GET A QUOTE FOR ISO STANDARD
+          </h3>
+
+          <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name *</label>
+                <input type="text" name="fname" class="form-control" placeholder="Your first name"
+                       [(ngModel)]="model.fname" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name *</label>
+                <input type="text" name="lname" class="form-control" placeholder="Your last name"
+                       [(ngModel)]="model.lname" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" name="email" class="form-control" placeholder="your@email.com"
+                     [(ngModel)]="model.email" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX"
+                     [(ngModel)]="model.phone">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Organization</label>
+              <input type="text" name="company" class="form-control" placeholder="Your company name"
+                     [(ngModel)]="model.company">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Service Required</label>
+              <select name="service" class="form-control" [(ngModel)]="model.service">
+                <option value="">Select a service...</option>
+                <option *ngFor="let opt of serviceOptions" [value]="opt">{{ opt }}</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Message *</label>
+              <textarea name="message" class="form-control" placeholder="Tell us about your requirements..."
+                        [(ngModel)]="model.message" required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit" [disabled]="formStatus === 'sending'">
+              <span *ngIf="formStatus !== 'sending'">GET A QUOTE &nbsp;<i class="fas fa-paper-plane"></i></span>
+              <span *ngIf="formStatus === 'sending'">Sending…</span>
+            </button>
+
+            <div *ngIf="formStatus === 'success'" class="form-msg success">{{ formMessage }}</div>
+            <div *ngIf="formStatus === 'error'"   class="form-msg error">{{ formMessage }}</div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
