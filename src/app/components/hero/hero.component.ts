@@ -16,6 +16,7 @@ export class HeroComponent implements OnInit, OnDestroy {
 
   slides = [
     {
+      image: 'assets/images/banner/004.png?v=2',
       tag: 'ISO Consultancy',
       title: 'ISO Certification<br>Consulting',
       subtitle: 'Achieve International Standards with Expert Guidance',
@@ -24,6 +25,7 @@ export class HeroComponent implements OnInit, OnDestroy {
       btn2: { label: 'Contact Us',    link: '/contact' }
     },
     {
+      image: 'assets/images/banner/2002.png?v=2',
       tag: 'ISO Training',
       title: 'ISO Training<br>Programs',
       subtitle: 'Customized Training for International Management Standards',
@@ -32,6 +34,7 @@ export class HeroComponent implements OnInit, OnDestroy {
       btn2: { label: 'Enquire Now',   link: '/contact' }
     },
     {
+      image: 'assets/images/banner/333.png?v=2',
       tag: 'Value Added Services',
       title: 'Compliance &<br>Value Added Services',
       subtitle: 'Supporting Businesses Beyond ISO Certification',

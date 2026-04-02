@@ -56,7 +56,7 @@ import { DataService } from '../../services/data.service';
         <div class="clients-header reveal">
           <span class="section-tag">Our Clients</span>
           <h2 class="section-title">Trusted by <span style="color:var(--gold-light)">Leading Businesses</span></h2>
-          <p class="clients-sub">Engineering · Automobile · Food Processing · Manufacturing</p>
+          <p class="clients-sub">Engineering · Automobile · Food Processing · Manufacturing · Textile</p>
         </div>
       </div>
 

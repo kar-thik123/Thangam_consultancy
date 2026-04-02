@@ -33,13 +33,13 @@ export class DataService {
   readonly whatsapp = '919677686377';
   readonly address  = '5/46E, Kaniyur, Karumathampatti, Coimbatore – 641659';
   readonly addressFull = 'THANGAM & CO, 5/46E, Kaniyur,\nKarumathampatti, Coimbatore,\nTamil Nadu – 641659';
-  readonly mapSrc = 'https://www.google.com/maps?q=11.1076,77.1526&z=17&output=embed';
+  readonly mapSrc = 'https://maps.google.com/maps?q=11.104660,77.175440&z=17&ie=UTF8&iwloc=&output=embed';
 
   readonly stats = [
     { num: '2021', label: 'Established' },
-    { num: 'Multi',  label: 'ISO Standards' },
+    { num: 'Multiple',  label: 'ISO Standards' },
     { num: '150+',  label: 'Clients Served' },
-    { num: '8+',   label: 'Industries' }
+    { num: 'Multiple',   label: 'Industries' }
   ];
 
   readonly services: Service[] = [
@@ -65,15 +65,16 @@ export class DataService {
   ];
 
   readonly industries = [
-    { img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=75', icon: 'fas fa-shopping-bag',name: 'Garments' },
-    { img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=75', icon: 'fas fa-tools',    name: 'Engineering' },
-    { img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=75', icon: 'fas fa-car',      name: 'Automobile' },
-    { img: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&q=75', icon: 'fas fa-industry', name: 'Foundry' },
-    { img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&q=75', icon: 'fas fa-apple-alt', name: 'Food Processing' },
-    { img: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&q=75', icon: 'fas fa-cog',      name: 'Manufacturing' },
-    { img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=75', icon: 'fas fa-flask',    name: 'Process Industries' },
-    { img: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&q=75', icon: 'fas fa-briefcase',name: 'Service Sector' },
-    { img: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=75', icon: 'fas fa-tshirt', name: 'Textile' }
+    { img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=75&v=2', icon: 'fas fa-tools',    name: 'Engineering' },
+    { img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=75&v=2', icon: 'fas fa-car',      name: 'Automobile' },
+    { img: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&q=75&v=2', icon: 'fas fa-industry', name: 'Foundry' },
+    { img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&q=75&v=2', icon: 'fas fa-apple-alt', name: 'Food Processing' },
+    { img: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&q=75&v=2', icon: 'fas fa-cog',      name: 'Manufacturing' },
+    { img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=75&v=2', icon: 'fas fa-shopping-bag',name: 'Garments' },
+    { img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=75&v=2', icon: 'fas fa-flask',    name: 'Process Industries' },
+    { img: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&q=75&v=2', icon: 'fas fa-briefcase',name: 'Service Sector' },
+    { img: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=75&v=2', icon: 'fas fa-tshirt', name: 'Textile' },
+    
   ];
 
   readonly clientsRow1 = [

@@ -4,7 +4,7 @@
 
     <div *ngFor="let slide of slides; let i = index"
          class="slide" [class.active-slide]="i === current">
-      <div class="slide-bg"></div>
+      <div class="slide-bg" [style.backgroundImage]="'url(' + slide.image + ')'"></div>
       <div class="slide-content">
         <span class="slide-tag" [innerHTML]="slide.tag"></span>
         <h1 class="slide-title" [innerHTML]="slide.title"></h1>

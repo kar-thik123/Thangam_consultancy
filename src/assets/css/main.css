@@ -67,9 +67,6 @@ nav { background:#fff; position:sticky; top:0; z-index:999; box-shadow:0 2px 16p
 .slide { width:33.333%; height:100%; position:relative; display:flex; align-items:center }
 .slide-bg { position:absolute; inset:0; background-size:cover; background-position:center; animation:kenBurns 14s ease-out infinite alternate }
 .slide-bg::after { content:""; position:absolute; inset:0; background:linear-gradient(110deg,rgba(9,30,51,.9) 0%,rgba(15,42,68,.72) 55%,rgba(15,42,68,.28) 100%) }
-.slide:nth-child(1) .slide-bg { background-image:url("https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=1800&q=85"); background-position:center 30% }
-.slide:nth-child(2) .slide-bg { background-image:url("https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1800&q=85") }
-.slide:nth-child(3) .slide-bg { background-image:url("https://images.unsplash.com/photo-1565514020179-026b92b84bb6?w=1800&q=85"); background-position:center 40% }
 .slide-content { position:relative; z-index:2; max-width:1240px; margin:0 auto; padding:0 52px; width:100% }
 .slide-tag { display:inline-block; background:var(--gold); color:var(--navy); font-size:.72rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; padding:5px 15px; border-radius:4px; margin-bottom:20px; opacity:0 }
 .slide-title { font-size:clamp(2.4rem,5vw,3.9rem); font-weight:700; color:#fff; line-height:1.1; margin-bottom:13px; opacity:0 }
