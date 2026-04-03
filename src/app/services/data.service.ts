@@ -28,9 +28,9 @@ export interface BlogPost {
 @Injectable({ providedIn: 'root' })
 export class DataService {
 
-  readonly phone    = '+91 96776 86377';
+  readonly phone    = '+91 95663 42067';
   readonly email    = 'info@thangamconsulting.com';
-  readonly whatsapp = '919677686377';
+  readonly whatsapp = '919566342067';
   readonly address  = '5/46E, Kaniyur, Karumathampatti, Coimbatore – 641659';
   readonly addressFull = 'THANGAM & CO, 5/46E, Kaniyur,\nKarumathampatti, Coimbatore,\nTamil Nadu – 641659';
   readonly mapSrc = 'https://maps.google.com/maps?q=11.104660,77.175440&z=17&ie=UTF8&iwloc=&output=embed';
@@ -103,18 +103,21 @@ export class DataService {
     { icon: 'fas fa-search',          title: 'Internal Audits & Management Review',   desc: 'Structured internal audit services and management review facilitation.',                                      tags: ['Internal Audit','NCR Closure'] },
     { icon: 'fas fa-handshake',       title: 'Customer Audit Support',                desc: 'Preparation and support for customer and second-party audit visits.',                                        tags: ['2nd Party Audit','Preparation'] },
     { icon: 'fas fa-broom',           title: '5S Implementation & Training',          desc: 'Systematic 5S workplace organization for improved operational efficiency.',                                  tags: ['Sort','Set in Order','Standardize','Sustain'] },
-    { icon: 'fas fa-industry',        title: 'Pollution Control Board Certification', desc: 'End-to-end PCB consent support including documentation and follow-up.',                                     tags: ['Consent to Establish','Consent to Operate'] },
     { icon: 'fas fa-fire-extinguisher',title: 'PESO Certification Support',           desc: 'Support for PESO licensing and certification requirements.',                                                 tags: ['PESO','Licensing'] },
     { icon: 'fas fa-file-contract',   title: 'Factory License Assistance',            desc: 'Factory license application, renewal, and compliance documentation.',                                       tags: ['Factory Act','Renewal'] }
   ];
 
   readonly envMonitoring = [
-    { icon: 'fas fa-wind',     label: 'Ambient Air Quality Monitoring' },
-    { icon: 'fas fa-smog',     label: 'Stack Emission Survey' },
-    { icon: 'fas fa-volume-up',label: 'Noise Level Monitoring' },
-    { icon: 'fas fa-vial',     label: 'VOC Survey' },
-    { icon: 'fas fa-sun',      label: 'Lux Level Study' },
-    { icon: 'fas fa-tint',     label: 'Water & Wastewater Analysis' }
+    { icon: 'fas fa-file-signature',  label: 'Consent to Establish (CTE) Order, Consent to Operate (CTO) Order, Renewal of Consent Order (RCO) and CTE & CTO Expansion / Extension' },
+    { icon: 'fas fa-exclamation-triangle', label: 'Authorization for Hazardous Waste / E-Waste / Bio-Medical Waste Management' },
+    { icon: 'fas fa-tint',            label: 'NOC for Abstract Ground Water from State Ground Water Board.' },
+    { icon: 'fas fa-clipboard-check', label: 'Environmental Impact Assessment (EIA)' },
+    { icon: 'fas fa-tasks',           label: 'Environmental Management Plan (EMP)' },
+    { icon: 'fas fa-microscope',      label: 'Environmental Monitoring (Ambient Air Quality, Stack Survey, Noise Level Survey, VOC Survey, Lux Level Study, Water and Waste Water Analysis).' },
+    { icon: 'fas fa-file-contract',   label: 'Environmental Compliance Report to MoEF&CC, CPCB & SPCB' },
+    { icon: 'fas fa-search',           label: 'EH&S Legal Compliance Audit / Gap Analysis' },
+    { icon: 'fas fa-tint',            label: 'EMS Audit / Water Audit' },
+    { icon: 'fas fa-users',           label: 'EMS Awareness Training' }
   ];
 
   readonly blogPosts: BlogPost[] = [

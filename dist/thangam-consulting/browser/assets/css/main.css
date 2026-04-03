@@ -327,7 +327,7 @@ footer { background:var(--navy-dark); color:rgba(255,255,255,.75) }
   .slide-btns { gap: 10px }
   .btn-primary, .btn-outline { padding: 11px 22px; font-size: 0.85rem }
   
-  .carousel-controls { bottom:140px; left:32px }
+  .carousel-controls { bottom:135px; left:32px }
   .stats-bar { flex-wrap:wrap; padding: 5px 0 } 
   .stat-item { flex:1 1 50%; border-bottom:1px solid rgba(255,255,255,.08); padding: 12px 6px }
   .stat-num { font-size: 1.5rem }
@@ -347,7 +347,7 @@ footer { background:var(--navy-dark); color:rgba(255,255,255,.75) }
   .slide-desc { font-size: 0.84rem; line-height: 1.6; margin-bottom: 20px }
   .slide-btns { flex-direction: column; align-items: flex-start; gap: 8px; width: 100% }
   .btn-primary, .btn-outline { width: 100%; text-align: center; padding: 12px }
-  .carousel-controls { bottom: 180px; left: 24px }
+  .carousel-controls { bottom: 165px; left: 24px }
   
   .services-grid,.training-grid,.vas-grid,.blog-grid,.strengths-grid { grid-template-columns:1fr }
   .industries-grid { grid-template-columns:repeat(2,1fr) }

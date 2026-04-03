@@ -5,6 +5,7 @@ import { FooterComponent } from './components/footer/footer.component';
 import { filter } from 'rxjs/operators';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { BlogService } from './services/blog.service';
+import { DataService } from './services/data.service';
 
 @Component({
   selector: 'app-root',
@@ -15,7 +16,11 @@ import { BlogService } from './services/blog.service';
 export class AppComponent implements OnInit {
   private destroyRef = inject(DestroyRef);
 
-  constructor(private router: Router, private blogService: BlogService) {}
+  constructor(
+    private router: Router,
+    private blogService: BlogService,
+    public data: DataService
+  ) {}
 
   ngOnInit() {
     this.blogService.initialize();

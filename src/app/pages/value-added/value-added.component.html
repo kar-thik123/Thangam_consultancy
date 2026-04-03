@@ -30,13 +30,14 @@
       <div class="vas-card reveal" style="grid-column:1/-1">
         <div class="vas-header">
           <div class="vas-icon"><i class="fas fa-leaf"></i></div>
-          <div class="vas-title">Environmental Monitoring Services</div>
+          <div class="vas-title">Pollution control board and Environment monitoring services</div>
         </div>
-        <div class="vas-desc">Comprehensive environmental monitoring and testing under NABL 17025 accreditation.</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:20px">
+        <div class="vas-desc">Comprehensive support for PCB compliance, environmental monitoring, and regulatory reporting.</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:20px">
           <div *ngFor="let e of data.envMonitoring"
-               style="background:var(--bg);padding:14px 16px;border-radius:8px;font-size:.85rem;color:var(--text-mid)">
-            <i [class]="e.icon" style="color:var(--gold);margin-right:8px"></i>{{ e.label }}
+               style="background:var(--bg);padding:14px 16px;border-radius:8px;font-size:0.9rem;color:var(--text-mid);line-height:1.5;display:flex;align-items:flex-start">
+            <i [class]="e.icon" style="color:var(--gold);margin-right:12px;margin-top:4px"></i>
+            <span>{{ e.label }}</span>
           </div>
         </div>
         <div style="margin-top:16px">
